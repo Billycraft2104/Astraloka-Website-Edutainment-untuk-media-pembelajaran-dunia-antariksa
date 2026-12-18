@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Teleskop · Astraloka</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <canvas id="sf"></canvas>
+    <nav>
+      <b>ASTRALOKA</b>
+      <div id="lk">
+        <a href="index.html">Beranda</a><a href="tata-surya.html">Tata Surya</a
+        ><a href="teleskop.html" class="on">Teleskop</a
+        ><a href="antariksa.html">Misi-misi</a
+        ><a href="index.html#about">Tentang</a>
+      </div>
+      <i id="pg"></i>
+    </nav>
+    <section id="tele">
+      <div id="trk">
+        <div
+          class="stick"
+          style="align-content: center; justify-items: start; padding: 0"
+        >
+          <div
+            style="width: 100%; padding-top: calc(62px + env(safe-area-inset-top, 0px))"
+          >
+            <div class="tr" id="tr"></div>
+          </div>
+          <div class="tl"><i id="tl"></i></div>
+        </div>
+      </div>
+      <div class="wrap rv">
+        <h3 class="sh3">Seberapa Kuat Sebuah Teleskop?</h3>
+        <div class="bx">
+          <div class="tabs" id="apb"></div>
+          <input
+            id="ap"
+            type="range"
+            min="-15"
+            max="282"
+            value="-15"
+            style="width: 100%"
+          />
+          <p class="tx" id="apo" style="margin-top: 0.8rem"></p>
+        </div>
+      </div>
+      <div class="wrap rv">
+        <h3 class="sh3">Melihat Lewat Spektrum Elektromagnetik</h3>
+        <div class="bx">
+          <div class="spb" id="spb"></div>
+          <p class="tx" id="spi"></p>
+        </div>
+      </div>
+      <div class="wrap rv">
+        <h3 class="sh3">Jenis-jenis Teleskop</h3>
+        <div class="sg" id="jn"></div>
+      </div>
+      <div class="wrap rv">
+        <h3 class="sh3">Di balik temuan Hubble</h3>
+        <div class="vwrap" id="vtypes"></div>
+      </div>
+      <div class="wrap rv" id="telescope-quiz"></div>
+    </section>
+    <footer>
+      ASTRALOKA <span>Eksplorasi sains, teleskop, dan misi luar angkasa.</span>
+    </footer>
+    <script src="js/common.js"></script>
+    <script src="js/teleskop.js"></script>
+  </body>
+</html>

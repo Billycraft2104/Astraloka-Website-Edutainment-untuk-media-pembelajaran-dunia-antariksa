@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Misi Antariksa · Astraloka</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <canvas id="sf"></canvas>
+    <nav>
+      <b>ASTRALOKA</b>
+      <div id="lk">
+        <a href="index.html">Beranda</a><a href="tata-surya.html">Tata Surya</a
+        ><a href="teleskop.html">Teleskop</a
+        ><a href="antariksa.html" class="on">Misi-misi</a
+        ><a href="index.html#about">Tentang</a>
+      </div>
+      <i id="pg"></i>
+    </nav>
+    <section id="ant">
+      <div class="hd rv">
+        <h2>Pusat <span>Kendali</span></h2>
+        <p>
+          Pilih orbit, lalu bantu wahana mengumpulkan data dan menghindari puing
+        </p>
+      </div>
+      <div class="mc rv">
+        <div class="bx">
+          <canvas id="rd" width="380" height="380"></canvas>
+          <div id="oi"></div>
+        </div>
+        <div class="bx">
+          <div class="orbit-game">
+            <div class="game-heading">
+              <div>
+                <span class="game-kicker">SIMULASI MISI</span>
+                <h3>Orbit Rescue</h3>
+              </div>
+              <span class="game-tag">MINI GAME</span>
+            </div>
+            <div class="game-hud" role="group" aria-label="Status permainan">
+              <div>
+                <span>DATA</span
+                ><strong><span id="game-score">0</span>/5</strong>
+              </div>
+              <div>
+                <span>WAKTU</span
+                ><strong
+                  ><span id="game-timer">30</span><small> dtk</small></strong
+                >
+              </div>
+              <div>
+                <span>WAHANA</span
+                ><strong
+                  ><span id="game-lives">3</span><small> nyawa</small></strong
+                >
+              </div>
+            </div>
+            <div class="game-briefing">
+              <span class="game-kicker" id="orbit-stage"
+                >TAHAP 1 · PILIH ORBIT YANG TEPAT</span
+              >
+              <p id="orbit-brief"></p>
+              <div
+                class="orbit-choices"
+                id="orbit-choices"
+                role="group"
+                aria-label="Pilih jenis orbit"
+              >
+                <button class="orbit-choice" data-orbit="LEO" type="button">
+                  <strong>LEO</strong><small>Orbit rendah</small>
+                </button>
+                <button class="orbit-choice" data-orbit="MEO" type="button">
+                  <strong>MEO</strong><small>Orbit menengah</small>
+                </button>
+                <button class="orbit-choice" data-orbit="GEO" type="button">
+                  <strong>GEO</strong><small>Geostasioner</small>
+                </button>
+              </div>
+              <p id="orbit-feedback" role="status" aria-live="polite">
+                Pilih orbit untuk membuka misi.
+              </p>
+            </div>
+            <div class="game-stage">
+              <canvas
+                id="orbit-canvas"
+                width="800"
+                height="600"
+                tabindex="0"
+                aria-label="Area permainan Orbit Rescue. Gerakkan wahana ke kiri atau kanan untuk mengambil data dan menghindari puing."
+              ></canvas>
+              <div class="game-overlay" id="game-overlay" hidden>
+                <div>
+                  <span class="game-kicker" id="game-overlay-kicker"
+                    >MISI SELESAI</span
+                  >
+                  <h4 id="game-overlay-title"></h4>
+                  <p id="game-overlay-copy"></p>
+                  <p class="game-lesson" id="game-lesson"></p>
+                  <button class="btn" id="game-retry" type="button">
+                    Tantangan berikutnya
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="game-controls">
+              <div class="game-pad" role="group" aria-label="Kontrol wahana">
+                <button
+                  class="game-direction"
+                  data-move="left"
+                  type="button"
+                  aria-label="Gerak ke kiri"
+                >
+                  ← <span>Kiri</span>
+                </button>
+                <button
+                  class="game-direction"
+                  data-move="right"
+                  type="button"
+                  aria-label="Gerak ke kanan"
+                >
+                  <span>Kanan</span> →
+                </button>
+              </div>
+              <p id="game-status" aria-live="polite">
+                Gunakan tombol panah atau A/D untuk bergerak.
+              </p>
+            </div>
+            <button
+              class="btn game-start"
+              id="game-start"
+              type="button"
+              disabled
+            >
+              Mulai misi
+            </button>
+            <p class="game-help">
+              Ambil ikon data biru · Hindari puing abu-abu
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="wrap rv">
+        <h3 class="sh3">Peran Satelit dalam Kehidupanmu</h3>
+        <div class="bx">
+          <div class="tabs" id="stb"></div>
+          <div class="tx" id="sti"></div>
+        </div>
+      </div>
+      <div class="wrap rv">
+        <h3 class="sh3">Fakta Stasiun Luar Angkasa Internasional</h3>
+        <div class="sg" id="iss"></div>
+      </div>
+      <div class="wrap rv" id="satellite-quiz"></div>
+      <h3 class="sh3" id="missions" style="margin: 3rem 5vw 0">
+        Jejak Misi Antariksa
+        <small style="font-size: 0.8rem; color: var(--mut)"
+          >(pilih misi untuk membuka cerita lengkap)</small
+        >
+      </h3>
+      <div class="cs" id="cs"></div>
+    </section>
+    <footer>
+      ASTRALOKA <span>Eksplorasi sains, teleskop, dan misi luar angkasa.</span>
+    </footer>
+    <script src="js/common.js"></script>
+    <script src="js/misi-data.js"></script>
+    <script src="js/antariksa.js"></script>
+  </body>
+</html>

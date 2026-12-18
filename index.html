@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Beranda · Astraloka</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <canvas id="sf"></canvas>
+    <nav>
+      <b>ASTRALOKA</b>
+      <div id="lk">
+        <a href="index.html" class="on">Beranda</a
+        ><a href="tata-surya.html">Tata Surya</a
+        ><a href="teleskop.html">Teleskop</a
+        ><a href="antariksa.html">Misi-misi</a><a href="#about">Tentang</a>
+      </div>
+      <i id="pg"></i>
+    </nav>
+    <section id="home">
+      <div class="stick">
+        <div class="solar-system" id="orb" aria-hidden="true">
+          <canvas id="hero3d"></canvas>
+        </div>
+        <div id="hh">
+          <h1>Jelajahi<br /><span>Alam Semesta</span></h1>
+          <p class="lead">
+            Tata surya 3D yang bisa kamu putar, evolusi teleskop dari Galileo
+            hingga Webb, serta misi dan satelit yang membuka langit.
+          </p>
+          <button class="btn" id="explore">Mulai Eksplorasi ↓</button>
+        </div>
+        <div class="ft" id="ft" aria-label="Pilih area eksplorasi">
+          <a class="feature-card feature-card--solar" href="tata-surya.html">
+            <span class="feature-icon" aria-hidden="true"
+              ><svg viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="7.5" />
+                <path
+                  d="M12 4.5c2.4 2.2 3.4 4.7 3.4 7.5s-1 5.3-3.4 7.5M4.5 12h15M6.7 7.2c3.4 1.9 7.2 1.9 10.6 0M6.7 16.8c3.4-1.9 7.2-1.9 10.6 0"
+                /></svg
+            ></span>
+            <span class="feature-label">01 <i></i> TATA SURYA</span>
+            <span class="feature-content"
+              ><span class="feature-kicker">JELAJAHI SEMESTA</span
+              ><strong>Tata Surya 3D</strong
+              ><span
+                >Putar planet, temukan bulan, dan lihat lebih dekat dunia yang
+                mengorbit Matahari.</span
+              ><span class="feature-cta">Mulai menjelajah <b>↗</b></span></span
+            >
+          </a>
+          <a class="feature-card feature-card--telescope" href="teleskop.html">
+            <span class="feature-icon" aria-hidden="true"
+              ><svg viewBox="0 0 24 24">
+                <path
+                  d="m4 10 10-4 3 7-10 4zM14 6l2-2 4 9-3 1M9 16l-1 5m5-7 4 6m-9-3h8"
+                /></svg
+            ></span>
+            <span class="feature-label">02 <i></i> TELESKOP</span>
+            <span class="feature-content"
+              ><span class="feature-kicker">MELIHAT LEBIH JAUH</span
+              ><strong>Evolusi Teleskop</strong
+              ><span
+                >Dari lensa Galileo hingga cermin emas James Webb yang mengintip
+                galaksi jauh.</span
+              ><span class="feature-cta"
+                >Lihat perjalanannya <b>↗</b></span
+              ></span
+            >
+          </a>
+          <a class="feature-card feature-card--missions" href="antariksa.html">
+            <span class="feature-icon" aria-hidden="true"
+              ><svg viewBox="0 0 24 24">
+                <path
+                  d="m12 3 3 7-3 11-3-11 3-7ZM9 10l-6 3 6 1m6-4 6 3-6 1m-3-4v7m-2-2h4"
+                /></svg
+            ></span>
+            <span class="feature-label">03 <i></i> MISI ANTARIKSA</span>
+            <span class="feature-content"
+              ><span class="feature-kicker">MELAMPAUI CAKRAWALA</span
+              ><strong>Misi &amp; Satelit</strong
+              ><span
+                >Ikuti perjalanan wahana antariksa, satelit, dan para penjelajah
+                di orbit.</span
+              ><span class="feature-cta">Ikuti misinya <b>↗</b></span></span
+            >
+          </a>
+        </div>
+      </div>
+    </section>
+    <section
+      class="wrap rv about-section"
+      id="about"
+      aria-labelledby="about-title"
+    >
+      <p class="about-kicker">TENTANG PROYEK</p>
+      <h2 class="about-title" id="about-title">Tentang Astraloka</h2>
+      <div class="bx about-panel">
+        <p class="about-lead">
+          Astraloka adalah proyek mata kuliah multimedia berupa media
+          edutainment interaktif yang mengajak pengunjung mengenal tata surya,
+          evolusi teleskop, serta misi dan satelit antariksa.
+        </p>
+        <div class="about-grid">
+          <article class="about-item">
+            <h3>Tujuan</h3>
+            <p>
+              Mengemas topik astronomi menjadi eksplorasi visual yang menarik
+              sekaligus membantu memahami konsep sains.
+            </p>
+          </article>
+          <article class="about-item">
+            <h3>Media dan teknologi</h3>
+            <p>
+              Menggabungkan simulasi 3D Three.js, animasi, linimasa, video,
+              mini-game, dan kuis interaktif.
+            </p>
+          </article>
+          <article class="about-item">
+            <h3>Kontributor</h3>
+            <p>
+              Dirancang dan dikembangkan secara mandiri oleh satu kontributor.
+            </p>
+          </article>
+          <article class="about-item">
+            <h3>Dukungan AI</h3>
+            <p>
+              Copilot dan Claude digunakan sebagai alat bantu ide dan
+              pengembangan. Arahan serta keputusan akhir tetap berada pada
+              kontributor.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <footer>
+      ASTRALOKA <span>Eksplorasi sains, teleskop, dan misi luar angkasa.</span>
+    </footer>
+    <script src="js/common.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="js/home.js"></script>
+  </body>
+</html>

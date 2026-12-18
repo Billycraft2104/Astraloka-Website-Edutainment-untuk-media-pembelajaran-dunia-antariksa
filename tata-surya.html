@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Tata Surya · Astraloka</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <canvas id="sf"></canvas>
+    <nav>
+      <b>ASTRALOKA</b>
+      <div id="lk">
+        <a href="index.html">Beranda</a
+        ><a href="tata-surya.html" class="on">Tata Surya</a
+        ><a href="teleskop.html">Teleskop</a
+        ><a href="antariksa.html">Misi-misi</a
+        ><a href="index.html#about">Tentang</a>
+      </div>
+      <i id="pg"></i>
+    </nav>
+    <section id="sun">
+      <div class="hd rv">
+        <h2>Tata <span>Surya</span></h2>
+        <p>
+          Seret untuk memutar · klik planet untuk fokus · Ctrl/Shift + scroll
+          atau tombol +/− untuk zoom (ukuran dan jarak tidak sesuai skala)
+        </p>
+      </div>
+      <div id="stage" class="rv">
+        <canvas id="c3"></canvas>
+        <div id="ctl">
+          <button class="sm" id="pa">⏸ Jeda</button
+          ><button class="sm on" id="ob">Orbit</button
+          ><button class="sm" id="zi">＋</button
+          ><button class="sm" id="zo">－</button
+          ><button class="sm" id="rs">⟲ Reset</button
+          ><label class="sm"
+            >Kecepatan
+            <input id="sp" type="range" min="0" max="5" step=".1" value="1"
+          /></label>
+        </div>
+        <aside id="card"></aside>
+        <div id="pl"></div>
+      </div>
+      <div id="profiles">
+        <div class="rv-sticky" id="revStage">
+          <svg id="revSvg" aria-hidden="true"></svg>
+          <canvas
+            id="rev3d"
+            aria-label="Magazine planet 3D yang berputar saat di-scroll"
+          ></canvas>
+          <div class="rv-frame">
+            <span>02 / PROFIL PLANET</span>
+            <span>SEMBILAN OBJEK · SATU TATA SURYA</span>
+          </div>
+          <div class="rv-panel" aria-live="polite">
+            <div class="rv-top">
+              <h2 id="revName" class="rv-name">
+                <span id="revNA" class="rv-lay"></span
+                ><span id="revNB" class="rv-lay rv-b"></span>
+              </h2>
+              <span id="revCount"></span>
+            </div>
+            <p class="rv-sub" id="revSub"></p>
+            <div class="rv-box">
+              <div class="rv-tabs" id="revTabs"></div>
+              <div class="rv-body" id="revBody"></div>
+            </div>
+          </div>
+          <div class="rv-ruler" aria-hidden="true">
+            <i id="revMark"><b id="revPct">000%</b></i>
+          </div>
+        </div>
+      </div>
+      <div class="wrap rv">
+        <h3 class="sh3">
+          Bandingkan Planet
+          <small style="font-size: 0.8rem; color: var(--mut)"
+            >(klik baris untuk membuka profilnya)</small
+          >
+        </h3>
+        <div class="ov"><table class="tb" id="cmp"></table></div>
+      </div>
+      <div class="wrap rv concept-section">
+        <div class="concept-heading">
+          <span class="concept-index">02 / PETA KOSMIK</span>
+          <h3>Struktur <span>Tata Surya</span></h3>
+          <p>
+            Setiap wilayah memiliki karakter dan bahan penyusun yang berbeda.
+            Buka kartu untuk menjelajahinya.
+          </p>
+        </div>
+        <div class="sg concept-grid" id="stt"></div>
+      </div>
+      <div class="wrap rv concept-section">
+        <div class="concept-heading">
+          <span class="concept-index">03 / ASAL-USUL UNSUR</span>
+          <h3>Dari Mana <span>Atom Berasal?</span></h3>
+          <p>
+            Unsur pembentuk planet dan kehidupan melewati perjalanan panjang di
+            alam semesta.
+          </p>
+        </div>
+        <div class="sg concept-grid" id="atm"></div>
+      </div>
+      <div class="wrap rv" id="solar-quiz"></div>
+    </section>
+    <footer>
+      ASTRALOKA <span>Eksplorasi sains, teleskop, dan misi luar angkasa.</span>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/tata-surya.js"></script>
+    <script src="js/profil-planet.js"></script>
+  </body>
+</html>
